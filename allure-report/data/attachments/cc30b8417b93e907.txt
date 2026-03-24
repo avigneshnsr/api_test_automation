@@ -1,0 +1,5 @@
+✓ Field 'userId' exists
+✓ Field 'id' exists
+✓ Field 'title' exists
+✓ Field 'body' exists
+✓ All fields have correct types!

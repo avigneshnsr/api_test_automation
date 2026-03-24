@@ -1,0 +1,3 @@
+
+Response time: 0.424365 seconds
+✓ Response time acceptable!

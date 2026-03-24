@@ -1,0 +1,4 @@
+
+Status Code: 200
+Patched Post: {'userId': 1, 'id': 1, 'title': 'Only Title Changed', 'body': 'quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto'}
+✓ Post partially updated!

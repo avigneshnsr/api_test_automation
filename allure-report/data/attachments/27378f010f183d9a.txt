@@ -1,0 +1,2 @@
+✓ Created post 101
+⚠️ Resource not persisted (expected for mock API)

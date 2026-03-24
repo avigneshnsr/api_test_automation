@@ -1,0 +1,4 @@
+
+Status Code: 201
+Response: {'title': 'My Test Post', 'body': 'This is a test post created by automation', 'userId': 1, 'id': 101}
+✓ Post created with ID: 101

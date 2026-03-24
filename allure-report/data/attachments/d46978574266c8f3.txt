@@ -1,0 +1,10 @@
+
+Status: 201
+Time: 0.650597s
+Response: {
+  "title": "Helper Test",
+  "body": "Testing with helper class",
+  "userId": 1,
+  "id": 101
+}...
+✓ POST test passed with helper!

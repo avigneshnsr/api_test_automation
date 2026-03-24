@@ -1,0 +1,3 @@
+✓ Valid request: 200 OK
+✓ Invalid ID: 404 Not Found
+✓ Create request: 201 Created

@@ -1,0 +1,5 @@
+
+Status Code: 200
+Response Time: 0.572511 seconds
+Number of posts: 100
+✓ Test Passed!
